@@ -1,7 +1,67 @@
 [
-  {"id":"sample-1","title":"The Grand Budapest Hotel","year":2014,"genres":["Comedy","Drama"],"rating":"8.1","runtime":"1h 39m","poster":"https://image.tmdb.org/t/p/w500/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg","description":"A legendary concierge and his young protégé become embroiled in a tale of theft, family intrigue and a changing Europe."},
-  {"id":"sample-2","title":"Dune: Part Two","year":2024,"genres":["Sci-Fi","Action"],"rating":"8.5","runtime":"2h 46m","poster":"https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg","description":"Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family."},
-  {"id":"sample-3","title":"Spider-Man: Across the Spider-Verse","year":2023,"genres":["Animation","Action"],"rating":"8.6","runtime":"2h 20m","poster":"https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj768tL.jpg","description":"Miles Morales journeys across the multiverse and encounters a team of Spider-People protecting its existence."},
-  {"id":"sample-4","title":"The Dark Knight","year":2008,"genres":["Action","Drama"],"rating":"9.0","runtime":"2h 32m","poster":"https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg","description":"Batman faces a criminal mastermind who pushes Gotham into chaos and tests the limits of the city's hero."},
-  {"id":"sample-5","title":"Everything Everywhere All at Once","year":2022,"genres":["Sci-Fi","Comedy"],"rating":"7.8","runtime":"2h 19m","poster":"https://image.tmdb.org/t/p/w500/w3LxiVYdWWRvEVdn5RYq6jIqkb1.jpg","description":"An exhausted laundromat owner is swept into an adventure across alternate realities."}
+  {
+    "id": "sample-1",
+    "title": "The Grand Budapest Hotel",
+    "year": 2014,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "rating": "8.1",
+    "runtime": "1h 39m",
+    "poster": "https://image.tmdb.org/t/p/w500/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg",
+    "description": "A legendary concierge and his young protégé become embroiled in a tale of theft, family intrigue and a changing Europe."
+  },
+  {
+    "id": "sample-2",
+    "title": "Dune: Part Two",
+    "year": 2024,
+    "genres": [
+      "Sci-Fi",
+      "Action"
+    ],
+    "rating": "8.5",
+    "runtime": "2h 46m",
+    "poster": "https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg",
+    "description": "Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family."
+  },
+  {
+    "id": "sample-3",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "genres": [
+      "Animation",
+      "Action"
+    ],
+    "rating": "8.6",
+    "runtime": "2h 20m",
+    "poster": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj768tL.jpg",
+    "description": "Miles Morales journeys across the multiverse and encounters a team of Spider-People protecting its existence."
+  },
+  {
+    "id": "sample-4",
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "rating": "9.0",
+    "runtime": "2h 32m",
+    "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "description": "Batman faces a criminal mastermind who pushes Gotham into chaos and tests the limits of the city's hero."
+  },
+  {
+    "id": "sample-5",
+    "title": "Everything Everywhere All at Once",
+    "year": 2022,
+    "genres": [
+      "Sci-Fi",
+      "Comedy"
+    ],
+    "rating": "7.8",
+    "runtime": "2h 19m",
+    "poster": "https://image.tmdb.org/t/p/w500/w3LxiVYdWWRvEVdn5RYq6jIqkb1.jpg",
+    "description": "An exhausted laundromat owner is swept into an adventure across alternate realities."
+  }
 ]
