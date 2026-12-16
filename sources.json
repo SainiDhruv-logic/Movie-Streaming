@@ -1,0 +1,8 @@
+{
+  "feeds": [],
+  "notes": [
+    "Add RSS or Atom feed URLs only when the publisher permits automated access and reuse of the feed metadata.",
+    "The importer stores titles, descriptions, categories and canonical source links. It does not download or extract video streams.",
+    "Poster image URLs are retained only when the feed provides them and its terms permit display."
+  ]
+}
