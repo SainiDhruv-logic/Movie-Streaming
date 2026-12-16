@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <meta name="description" content="Discover films, explore details and watch through authorized sources.">
+  <title>CineVault — Discover your next film</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">C</span><span>CINE<span class="brand-accent">VAULT</span></span></a>
+    <nav class="nav-links"><a class="active" href="#home">Home</a><a href="#catalogue">Discover</a><a href="#catalogue">Movies</a></nav>
+    <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search titles, genres..." autocomplete="off"></label>
+  </header>
+  <main id="home">
+    <section class="hero" id="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="live-dot"></span> YOUR NEXT MOVIE NIGHT STARTS HERE</p>
+        <h1>Stories worth<br><em>staying in for.</em></h1>
+        <p class="hero-copy">Explore films, find your next favourite, and jump to authorized viewing sources.</p>
+        <a class="primary-btn" href="#catalogue">Explore catalogue <span>↗</span></a>
+      </div>
+      <div class="hero-note"><span>01</span><i></i><span>CURATED DISCOVERY</span></div>
+    </section>
+    <section class="catalogue-section" id="catalogue">
+      <div class="section-heading"><div><p class="eyebrow">THE COLLECTION</p><h2>Explore the catalogue</h2></div><span class="result-count" id="resultCount">Loading films…</span></div>
+      <div class="filters" id="filters"><button class="filter active" data-filter="All">All films</button><button class="filter" data-filter="Action">Action</button><button class="filter" data-filter="Drama">Drama</button><button class="filter" data-filter="Comedy">Comedy</button><button class="filter" data-filter="Animation">Animation</button><button class="filter" data-filter="Sci-Fi">Sci-Fi</button></div>
+      <div class="movie-grid" id="movieGrid" aria-live="polite"></div>
+      <p class="empty-state" id="emptyState" hidden>No films found. Try another search or category.</p>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">C</span><span>CINE<span class="brand-accent">VAULT</span></span></a><p>Discover cinema. Watch through authorized sources.</p><span>© <span id="year"></span> CineVault</span></footer>
+  <dialog id="movieDialog" class="movie-dialog"><button class="dialog-close" id="dialogClose" aria-label="Close">×</button><div id="dialogContent"></div></dialog>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
